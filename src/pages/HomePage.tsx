@@ -1,14 +1,7 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Code2,
-  Globe,
-  Mail,
-  Send,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, Code2, Mail, Send } from "lucide-react";
 import { ContactForm } from "../components/ContactForm";
 import { EASE_EDITORIAL, KineticReveal } from "../components/MotionPrimitives";
 import { FloatingBadges } from "../components/FloatingBadges";
@@ -711,30 +704,6 @@ export function HomePage({
                           {lang === "uz"
                             ? "Professional profil"
                             : "Professional profile"}
-                        </span>
-                      </span>
-                    </span>
-                    <ArrowUpRight className="h-4 w-4 text-zinc-500 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-emerald-400" />
-                  </a>
-                )}
-
-                {featuredProject?.live_url && (
-                  <a
-                    href={featuredProject.live_url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="group flex items-center justify-between rounded-2xl border border-white/10 bg-black/40 p-4 text-sm backdrop-blur transition hover:border-emerald-400/45 hover:bg-emerald-950/20"
-                  >
-                    <span className="inline-flex items-center gap-3 font-medium text-white">
-                      <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-emerald-400/25 bg-emerald-400/10 text-emerald-400">
-                        <Globe className="h-4 w-4" />
-                      </span>
-                      <span>
-                        {featuredProject.title}
-                        <span className="block text-xs font-normal text-zinc-400">
-                          {lang === "uz"
-                            ? "Jonli platformaga o'tish"
-                            : "Visit live platform"}
                         </span>
                       </span>
                     </span>
